@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+
+::selection {
+  background: rgba(252, 79, 246, 0.25);
+  color: #fff;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: linear-gradient(#5D6EF3, #FC4FF6);
+}
